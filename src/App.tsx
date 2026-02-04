@@ -4,7 +4,7 @@ import { TooltipProvider } from '@/components/ui/tooltip';
 export function App() {
   return (
     <TooltipProvider>
-      <div className="min-h-screen p-8">
+      <div className="h-screen">
         <PlateEditor />
       </div>
     </TooltipProvider>

@@ -4,7 +4,6 @@ import { normalizeNodeId } from 'platejs';
 import { Plate, usePlateEditor } from 'platejs/react';
 
 import { EditorKit } from '@/components/editor/editor-kit';
-import { SettingsDialog } from '@/components/editor/settings-dialog';
 import { Editor, EditorContainer } from '@/components/ui/editor';
 import { AnswersPanel } from '@/components/ui/answers-panel';
 
@@ -12,18 +11,17 @@ export function PlateEditor() {
   const editor = usePlateEditor({
     plugins: EditorKit,
     value,
+    readOnly: true,
   });
 
   return (
     <Plate editor={editor}>
-      <div className="flex h-full">
-        <EditorContainer className="flex-1">
-          <Editor variant="demo" />
+      <div className="flex h-screen overflow-hidden">
+        <EditorContainer className="flex-1 overflow-y-auto">
+          <Editor variant="fullWidth" />
         </EditorContainer>
         <AnswersPanel />
       </div>
-
-      <SettingsDialog />
     </Plate>
   );
 }
