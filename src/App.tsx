@@ -1,8 +1,13 @@
+import { PlateEditor } from '@/components/editor/plate-editor';
+import { TooltipProvider } from '@/components/ui/tooltip';
+
 export function App() {
   return (
-    <div className="flex items-center justify-center min-h-screen">
-      <div className="font-medium">Hello World</div>
-    </div>
+    <TooltipProvider>
+      <div className="min-h-screen p-8">
+        <PlateEditor />
+      </div>
+    </TooltipProvider>
   )
 }
 
