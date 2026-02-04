@@ -3,11 +3,11 @@
 import { ListPlugin } from '@platejs/list/react';
 import { KEYS } from 'platejs';
 
-import { IndentKit } from '@/components/editor/plugins/indent-kit';
+// IndentKit removed
 import { BlockList } from '@/components/ui/block-list';
 
 export const ListKit = [
-  ...IndentKit,
+  // IndentKit removed
   ListPlugin.configure({
     inject: {
       targetPlugins: [

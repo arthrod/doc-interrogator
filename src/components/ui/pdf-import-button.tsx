@@ -59,18 +59,14 @@ export function PdfImportButton() {
         onChange={handleFileChange}
       />
       
-      <Tooltip>
-        <TooltipTrigger asChild>
-          <Button
-            size="sm"
-            variant="ghost"
-            onClick={() => inputRef.current?.click()}
-          >
-            <FileText className="size-4" />
-          </Button>
-        </TooltipTrigger>
-        <TooltipContent>Import PDF Text</TooltipContent>
-      </Tooltip>
+      <Button
+        size="sm"
+        variant="outline"
+        onClick={() => inputRef.current?.click()}
+      >
+        <FileText className="mr-2 size-4" />
+        Import PDF
+      </Button>
     </>
   );
 }

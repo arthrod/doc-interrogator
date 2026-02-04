@@ -8,6 +8,9 @@ import { FloatingToolbarButtons } from '@/components/ui/floating-toolbar-buttons
 export const FloatingToolbarKit = [
   createPlatePlugin({
     key: 'floating-toolbar',
+    options: {
+      ignoreReadOnly: true,
+    },
     render: {
       afterEditable: () => (
         <FloatingToolbar>

@@ -113,6 +113,7 @@ export const turnIntoItems = [
     label: 'Code',
     value: KEYS.codeBlock,
   },
+  /* Code Drawing removed
   {
     icon: <Code2 />,
     keywords: [
@@ -126,6 +127,7 @@ export const turnIntoItems = [
     label: 'Code Drawing',
     value: KEYS.codeDrawing,
   },
+  */
   {
     icon: <QuoteIcon />,
     keywords: ['citation', 'blockquote', '>'],

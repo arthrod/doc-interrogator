@@ -10,18 +10,18 @@ import {
   BaseUnderlinePlugin,
 } from '@platejs/basic-nodes';
 
-import { CodeLeafStatic } from '@/components/ui/code-node-static';
-import { HighlightLeafStatic } from '@/components/ui/highlight-node-static';
-import { KbdLeafStatic } from '@/components/ui/kbd-node-static';
+import { CodeLeaf } from '@/components/ui/code-node';
+import { HighlightLeaf } from '@/components/ui/highlight-node';
+import { KbdLeaf } from '@/components/ui/kbd-node';
 
 export const BaseBasicMarksKit = [
   BaseBoldPlugin,
   BaseItalicPlugin,
   BaseUnderlinePlugin,
-  BaseCodePlugin.withComponent(CodeLeafStatic),
+  BaseCodePlugin.withComponent(CodeLeaf),
   BaseStrikethroughPlugin,
   BaseSubscriptPlugin,
   BaseSuperscriptPlugin,
-  BaseHighlightPlugin.withComponent(HighlightLeafStatic),
-  BaseKbdPlugin.withComponent(KbdLeafStatic),
+  BaseHighlightPlugin.withComponent(HighlightLeaf),
+  BaseKbdPlugin.withComponent(KbdLeaf),
 ];

@@ -157,11 +157,7 @@ export function BlockContextMenu({ children }: { children: React.ReactNode }) {
                 >
                   Blockquote
                 </ContextMenuItem>
-                <ContextMenuItem
-                  onClick={() => handleTurnInto(KEYS.codeDrawing)}
-                >
-                  Code Drawing
-                </ContextMenuItem>
+                {/* Code Drawing removed */}
               </ContextMenuSubContent>
             </ContextMenuSub>
           </ContextMenuGroup>

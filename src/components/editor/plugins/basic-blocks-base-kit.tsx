@@ -10,26 +10,26 @@ import {
 } from '@platejs/basic-nodes';
 import { BaseParagraphPlugin } from 'platejs';
 
-import { BlockquoteElementStatic } from '@/components/ui/blockquote-node-static';
+import { BlockquoteElement } from '@/components/ui/blockquote-node';
 import {
-  H1ElementStatic,
-  H2ElementStatic,
-  H3ElementStatic,
-  H4ElementStatic,
-  H5ElementStatic,
-  H6ElementStatic,
-} from '@/components/ui/heading-node-static';
-import { HrElementStatic } from '@/components/ui/hr-node-static';
-import { ParagraphElementStatic } from '@/components/ui/paragraph-node-static';
+  H1Element,
+  H2Element,
+  H3Element,
+  H4Element,
+  H5Element,
+  H6Element,
+} from '@/components/ui/heading-node';
+import { HrElement } from '@/components/ui/hr-node';
+import { ParagraphElement } from '@/components/ui/paragraph-node';
 
 export const BaseBasicBlocksKit = [
-  BaseParagraphPlugin.withComponent(ParagraphElementStatic),
-  BaseH1Plugin.withComponent(H1ElementStatic),
-  BaseH2Plugin.withComponent(H2ElementStatic),
-  BaseH3Plugin.withComponent(H3ElementStatic),
-  BaseH4Plugin.withComponent(H4ElementStatic),
-  BaseH5Plugin.withComponent(H5ElementStatic),
-  BaseH6Plugin.withComponent(H6ElementStatic),
-  BaseBlockquotePlugin.withComponent(BlockquoteElementStatic),
-  BaseHorizontalRulePlugin.withComponent(HrElementStatic),
+  BaseParagraphPlugin.withComponent(ParagraphElement),
+  BaseH1Plugin.withComponent(H1Element),
+  BaseH2Plugin.withComponent(H2Element),
+  BaseH3Plugin.withComponent(H3Element),
+  BaseH4Plugin.withComponent(H4Element),
+  BaseH5Plugin.withComponent(H5Element),
+  BaseH6Plugin.withComponent(H6Element),
+  BaseBlockquotePlugin.withComponent(BlockquoteElement),
+  BaseHorizontalRulePlugin.withComponent(HrElement),
 ];

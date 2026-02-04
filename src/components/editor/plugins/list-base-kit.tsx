@@ -1,11 +1,10 @@
 import { BaseListPlugin } from '@platejs/list';
 import { KEYS } from 'platejs';
 
-import { BaseIndentKit } from '@/components/editor/plugins/indent-base-kit';
-import { BlockListStatic } from '@/components/ui/block-list-static';
+import { BlockList } from '@/components/ui/block-list';
 
 export const BaseListKit = [
-  ...BaseIndentKit,
+  // Indent plugin removed
   BaseListPlugin.configure({
     inject: {
       targetPlugins: [
@@ -13,11 +12,10 @@ export const BaseListKit = [
         KEYS.p,
         KEYS.blockquote,
         KEYS.codeBlock,
-        KEYS.toggle,
       ],
     },
     render: {
-      belowNodes: BlockListStatic,
+      belowNodes: BlockList as any, // Type cast to handle RenderNodeWrapper vs RenderStaticNodeWrapper
     },
   }),
 ];

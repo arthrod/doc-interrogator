@@ -6,15 +6,15 @@ import {
 } from '@platejs/table';
 
 import {
-  TableCellElementStatic,
-  TableCellHeaderElementStatic,
-  TableElementStatic,
-  TableRowElementStatic,
-} from '@/components/ui/table-node-static';
+  TableCellElement,
+  TableCellHeaderElement,
+  TableElement,
+  TableRowElement,
+} from '@/components/ui/table-node';
 
 export const BaseTableKit = [
-  BaseTablePlugin.withComponent(TableElementStatic),
-  BaseTableRowPlugin.withComponent(TableRowElementStatic),
-  BaseTableCellPlugin.withComponent(TableCellElementStatic),
-  BaseTableCellHeaderPlugin.withComponent(TableCellHeaderElementStatic),
+  BaseTablePlugin.withComponent(TableElement),
+  BaseTableRowPlugin.withComponent(TableRowElement),
+  BaseTableCellPlugin.withComponent(TableCellElement),
+  BaseTableCellHeaderPlugin.withComponent(TableCellHeaderElement),
 ];

@@ -38,6 +38,7 @@ export function FloatingToolbar({
     editorId,
     focusedEditorId,
     hideToolbar: isFloatingLinkOpen || isAIChatOpen,
+    ignoreReadOnly: true,
     ...state,
     floatingOptions: {
       middleware: [

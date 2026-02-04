@@ -42,12 +42,9 @@ export function AnswersPanel() {
         isOpen ? 'w-[350px]' : 'w-0'
       )}
     >
-      {/* Toggle Button */}
+      {/* Toggle Button - visible on the left edge */}
       <Button
-        className={cn(
-          'absolute left-0 top-4 z-10 h-8 w-8 -translate-x-1/2 rounded-full shadow-md',
-          !isOpen && 'left-0 translate-x-0'
-        )}
+        className="absolute -left-10 top-4 z-50 h-8 w-8 rounded-full shadow-md"
         size="icon"
         variant="outline"
         onClick={toggle}

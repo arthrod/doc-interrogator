@@ -1,11 +1,11 @@
 import { BaseColumnItemPlugin, BaseColumnPlugin } from '@platejs/layout';
 
 import {
-  ColumnElementStatic,
-  ColumnGroupElementStatic,
-} from '@/components/ui/column-node-static';
+  ColumnElement,
+  ColumnGroupElement,
+} from '@/components/ui/column-node';
 
 export const BaseColumnKit = [
-  BaseColumnPlugin.withComponent(ColumnGroupElementStatic),
-  BaseColumnItemPlugin.withComponent(ColumnElementStatic),
+  BaseColumnPlugin.withComponent(ColumnGroupElement),
+  BaseColumnItemPlugin.withComponent(ColumnElement),
 ];

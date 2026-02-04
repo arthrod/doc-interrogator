@@ -6,18 +6,18 @@ import {
 import { all, createLowlight } from 'lowlight';
 
 import {
-  CodeBlockElementStatic,
-  CodeLineElementStatic,
-  CodeSyntaxLeafStatic,
-} from '@/components/ui/code-block-node-static';
+  CodeBlockElement,
+  CodeLineElement,
+  CodeSyntaxLeaf,
+} from '@/components/ui/code-block-node';
 
 const lowlight = createLowlight(all);
 
 export const BaseCodeBlockKit = [
   BaseCodeBlockPlugin.configure({
-    node: { component: CodeBlockElementStatic },
+    node: { component: CodeBlockElement },
     options: { lowlight },
   }),
-  BaseCodeLinePlugin.withComponent(CodeLineElementStatic),
-  BaseCodeSyntaxPlugin.withComponent(CodeSyntaxLeafStatic),
+  BaseCodeLinePlugin.withComponent(CodeLineElement),
+  BaseCodeSyntaxPlugin.withComponent(CodeSyntaxLeaf),
 ];

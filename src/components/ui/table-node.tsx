@@ -74,10 +74,7 @@ import { Popover, PopoverContent } from '@/components/ui/popover';
 import { cn } from '@/lib/utils';
 
 import { blockSelectionVariants } from './block-selection';
-import {
-  ColorDropdownMenuItems,
-  DEFAULT_COLORS,
-} from './font-color-toolbar-button';
+// Font color toolbar removed
 import { ResizeHandle } from './resize-handle';
 import {
   BorderAllIcon,
@@ -382,14 +379,6 @@ function ColorDropdownMenu({
   const editor = useEditorRef();
   const selectedCells = usePluginOption(TablePlugin, 'selectedCells');
 
-  const onUpdateColor = React.useCallback(
-    (color: string) => {
-      setOpen(false);
-      setCellBackground(editor, { color, selectedCells: selectedCells ?? [] });
-    },
-    [selectedCells, editor]
-  );
-
   const onClearColor = React.useCallback(() => {
     setOpen(false);
     setCellBackground(editor, {
@@ -406,11 +395,8 @@ function ColorDropdownMenu({
 
       <DropdownMenuContent align="start">
         <ToolbarMenuGroup label="Colors">
-          <ColorDropdownMenuItems
-            className="px-2"
-            colors={DEFAULT_COLORS}
-            updateColor={onUpdateColor}
-          />
+          {/* ColorDropdownMenuItems removed - font color plugin deleted */}
+          <div className="px-2 text-muted-foreground">Color options removed</div>
         </ToolbarMenuGroup>
         <DropdownMenuGroup>
           <DropdownMenuItem className="p-2" onClick={onClearColor}>

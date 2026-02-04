@@ -1,7 +1,7 @@
 import { BaseCommentPlugin } from '@platejs/comment';
 
-import { CommentLeafStatic } from '@/components/ui/comment-node-static';
+import { CommentLeaf } from '@/components/ui/comment-node';
 
 export const BaseCommentKit = [
-  BaseCommentPlugin.withComponent(CommentLeafStatic),
+  BaseCommentPlugin.withComponent(CommentLeaf),
 ];

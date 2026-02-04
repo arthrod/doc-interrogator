@@ -182,11 +182,7 @@ const groups: Group[] = [
         label: 'Excalidraw',
         value: KEYS.excalidraw,
       },
-      {
-        icon: <Code2 />,
-        label: 'Code Drawing',
-        value: KEYS.codeDrawing,
-      },
+      // Code Drawing removed
     ].map((item) => ({
       ...item,
       onSelect: (editor, value) => {
